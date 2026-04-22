@@ -1,0 +1,6 @@
+{
+  "name": "Smart File Manager",
+  "description": "A modern, Material Design 3 file manager with storage analytics, virtual file system, and secure folder capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
